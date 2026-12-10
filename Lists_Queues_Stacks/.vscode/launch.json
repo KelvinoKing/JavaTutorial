@@ -53,7 +53,7 @@
             "projectName": "Lists_Queues_Stacks_2f71b779"
         },
         {
-            "vmArgs": "--module-path \"/home/kelvino/Downloads/javafx-sdk-21.0.3/lib\" --add-modules javafx.controls,javafx.fxml",
+            "vmArgs": "--module-path \"C:/Users/Kelvin/OneDrive/Documents/Projects/javafx-sdk-21.0.3/lib\" --add-modules javafx.controls,javafx.fxml",
             "type": "java",
             "name": "StoreNumsLinkedList",
             "request": "launch",
