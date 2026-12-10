@@ -16,3 +16,10 @@ Meanwhile, the compiled output files will be generated in the `bin` folder by de
 ## Dependency Management
 
 The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+
+
+## Running the program commands
+
+- `compile`: C:\Users\Kelvin\Downloads\Java Tutorials\JavaTutorial\Lists_Queues_Stacks\BouncingBall> javac --module-path "C:\Users\Kelvin\OneDrive\Documents\Projects\javafx-sdk-21.0.3\lib" --add-modules javafx.controls,javafx.fxml -d bin src\App.java
+
+- `run`: C:\Users\Kelvin\Downloads\Java Tutorials\JavaTutorial\Lists_Queues_Stacks\BouncingBall> java --module-path "C:\Users\Kelvin\OneDrive\Documents\Projects\javafx-sdk-21.0.3\lib" --add-modules javafx.controls,javafx.fxml -cp bin App
